@@ -1,2 +1,24 @@
 # guessing-word-game
-A simple Python-based word guessing game with multiple difficulty levels. The program randomly selects words and provides position-based hints after each attempt. Tracks user attempts, supports exit options, and offers a replay feature. A beginner-friendly mini project demonstrating logic, loops, and string operations.
+Word Guessing Game – Python A simple and fun Python-based word guessing game with three difficulty levels: Easy, Medium, and Hard. The program selects a random word and gives hints after each incorrect guess by revealing correctly placed letters. It also counts attempts, supports exit commands, and allows replaying the game. Features
+
+Multiple difficulty levels
+
+Random word selection
+
+Position-based hints
+
+Attempt counter
+
+Replay option
+
+Beginner-friendly logic and clean flow
+
+Technologies Used
+
+Python
+
+Random Library
+
+How to Run python filename.py
+
+Project File Your main script: c560169e-cd41-4589-99bf-0dbaf81dca34.py
